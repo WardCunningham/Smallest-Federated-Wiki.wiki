@@ -15,6 +15,12 @@ The Smallest Federated Wiki project wants to be small in the "easy to learn powe
 
 # Project Roadmap
 
+Here we declare our intention, but stop short of commitment.
+We identify useful releases as demos or prototypes.
+We subdivide these into thrusts, and thrusts into bullets of activity.
+
+## Demonstrable Federation
+
 Federate multiple instances of this wiki.
 
 * Create sample pages that reference federated servers, probably by journaling clone events.
@@ -28,6 +34,8 @@ Cross-page refactoring.
 * Implement server side ajax for updating two pages at once.
 * Resolve use of css IDs when viewing multiple identical paragraphs.
 
+## Engaging Prototype
+
 Paragraph Editor.
 
 * Tap or hover to bring up edit command
@@ -39,6 +47,3 @@ Generalized Editor.
 * Similar gestures open plug-in editors.
 * Image editor uploads images.
 * Data editor adds or removes datapoints.
-
-
-

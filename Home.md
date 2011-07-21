@@ -1,6 +1,6 @@
 # Project Goals
 
-The Smallest Federated Wiki project wants to be small in the "easy to learn powerful ideas" version of small. It wants to be a wiki so that strangers can meet and works of value together. And, it wants to be federated so that the burden of maintaining long-lasting content is shared among those who care.
+The Smallest Federated Wiki project wants to be small in the "easy to learn powerful ideas" version of small. It wants to be a wiki so that strangers can meet and create works of value together. And it wants to be federated so that the burden of maintaining long-lasting content is shared among those who care.
 
 # Project History
 

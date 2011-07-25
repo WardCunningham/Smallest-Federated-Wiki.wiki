@@ -36,6 +36,12 @@ Cross-page refactoring.
 
 ## Engaging Prototype
 
+Mobile Friendly Gestures.
+
+* Hover/Tap to expose actions.
+* Internal link adds a column, discard to right.
+* Side scrolling when active columns exceeds display width. 
+
 Paragraph Editor.
 
 * Tap or hover to bring up edit command

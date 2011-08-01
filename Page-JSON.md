@@ -20,4 +20,4 @@ Issues
   * Items use an id while pages have names. I suggest both have an id(uuid) and name.
   * Item.id could be a hash of the item content.
   * Story.id could be a hash of the Item.ids.
-  * Use a reversion number, at the page level, (and story and paragraph?)
+  * Page.trail = array of entries. entry = [Page.hash(all story ids), source URL]

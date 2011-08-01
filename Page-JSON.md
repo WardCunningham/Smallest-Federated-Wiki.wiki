@@ -1,3 +1,4 @@
+Example page JSON, from file data/pages/welcome-visitors
 <pre>
 {
     "title": "Welcome Visitors",

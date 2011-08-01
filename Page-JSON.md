@@ -17,7 +17,8 @@ Issues
 
   * Page has a name but its in the filename, not in the JSON
   * Story has no identifier
-  * Items use an id while pages have names. I suggest both have an id(uuid) and name.
-  * Item.id could be a hash of the item content.
-  * Story.id could be a hash of the Item.ids.
-  * Page.trail = array of entries. entry = [Page.hash(all story ids), source URL]
+  * Items use an id while pages have names. I suggest both have an id(uuid), revision and name.
+  * Item.revision could be a hash of the item content.
+  * Story.revision could be a hash of the Story content (story attributes and item revisions)
+  * Page.revision could be a hash of Storys.revision
+  * Page.trail = array of entries. entry = [Page.revision, source URL]

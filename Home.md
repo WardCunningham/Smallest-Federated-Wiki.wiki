@@ -29,8 +29,8 @@ Federate multiple instances of this wiki.
 
 Cross-page refactoring.
 
-* Render two pages in two lists that jQuery can sort.
-* Handle drag-and-drop between lists.
+* Render two pages in two lists that jQuery can sort. DONE.
+* Handle drag-and-drop between lists. DONE.
 * Implement server side ajax for updating two pages at once.
 * Resolve use of css IDs when viewing multiple identical paragraphs.
 
@@ -44,8 +44,8 @@ Mobile Friendly Gestures.
 
 Paragraph Editor.
 
-* Tap or hover to bring up edit command
-* Edit within pop-up dialog: save or cancel.
+* Tap or hover to bring up edit command.
+* Edit within pop-up dialog. DONE.
 * [+] to add new paragraph.
 
 Generalized Editor.

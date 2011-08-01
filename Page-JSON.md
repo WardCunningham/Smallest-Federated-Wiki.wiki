@@ -19,6 +19,6 @@ Issues
   * Story has no identifier
   * Items use an id while pages have names. I suggest both have an id(uuid), revision and name.
   * Item.revision could be a hash of the item content.
-  * Story.revision could be a hash of the Story content (story attributes and item revisions)
-  * Page.revision could be a hash of Storys.revision
+  * Story.revision could be a hash of the Story atrributes and latest rev on each item
+  * Page.revision could be a hash of Page attributes and latest rev on each story
   * Page.trail = array of entries. entry = [Page.revision, source URL]

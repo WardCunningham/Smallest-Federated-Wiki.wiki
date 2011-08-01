@@ -18,3 +18,6 @@ Issues
   * Page has a name but its in the filename, not in the JSON
   * Story has no identifier
   * Items use an id while pages have names. I suggest both have an id(uuid) and name.
+  * Item.id could be a hash of the item content.
+  * Story.id could be a hash of the Item.ids.
+  * Use a reversion number, at the page level, (and story and paragraph?)

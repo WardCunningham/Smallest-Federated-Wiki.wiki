@@ -1,5 +1,5 @@
 ## Page
-A page describes an HTML page with zero or more stories on it.
+A page contains a name, title, and one or more stories.
 
 The following path displays a page with one story, the story named 'welcome-visitors'.
 

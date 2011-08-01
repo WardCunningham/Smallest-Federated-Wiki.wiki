@@ -14,6 +14,7 @@ Example page JSON, from file data/pages/welcome-visitors
 </pre>
 
 Issues
+
   * Page has a name but its in the filename, not in the JSON
   * Story has no identifier
   * Items use an id while pages have names. I suggest both have an id(uuid) and name.

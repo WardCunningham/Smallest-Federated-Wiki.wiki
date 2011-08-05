@@ -13,9 +13,18 @@ Example page JSON, from file data/pages/welcome-visitors
 }
 </pre>
 
-Issues
+The welcome-visitors page above was the first ever written. It would be poetic if all future versions of this wiki can read and render this simplest of pages. (Kinda like browsers supporting HTTP 0.9)
 
-  * Page has a name but its in the filename, not in the JSON
+The `synopsys' binding is not yet used. This is an example of suggesting functionality through sample data. What would you do with a synopsys? Label search results? Add alt-text to hyperlinks?
+
+It would be good to document all keys, their purpose, and where (if) they are used.
+
+
+
+Identifier Issues
+-----------------
+
+  * Page has a name but its in the filename, not in the JSON (Perhaps the name is a munged version of the title?)
   * Story has no identifier
   * Items use an id while pages have names. I suggest both have an id(uuid), revision and name.
   * Item.revision could be a hash of the item content.

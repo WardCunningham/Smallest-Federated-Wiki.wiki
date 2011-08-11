@@ -28,6 +28,9 @@ Example page JSON, from file data/pages/welcome-visitors
                 "http://c2.com/~ward/fw"
     ],
     "journal": [
+                  {"type":   "edit",
+                   "id":     "15411293042b2735",
+                   "text":   "the paragraph now says this"}
     ]
 }
 </pre>

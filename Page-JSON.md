@@ -7,8 +7,22 @@ Example page JSON, from file data/pages/welcome-visitors
         {
             "id": "7b56f22a4b9ee974",
             "type": "paragraph",
-            "text": "Welcome to the federated wiki. This page was first drafted Sunday, June 26th, 2011, at [[indie-web-camp]]. You are welcome to copy this page to any server you own and revise its welcoming message as you see fit. You can assume this has happened many times already."
-        }
+            "text": "Welcome to the federated wiki. This page was first drafted 
+                     Sunday, June 26th, 2011, at [[indie-web-camp]]. You are welcome 
+                     to copy this page to any server you own and revise its welcoming
+                     message as you see fit. You can assume this has happened many 
+                     times already."
+        },
+        {
+             "id": "8d8a6cf94b72e848",
+             "type": "image",
+             "width": "300px",
+             "height": "200px",
+             "caption": "Ward's Lighted Electric Bike at [http://www.shift2bikes.org
+                         /cal/viewpp2011.php#24-2144 Pedalpalooza]",
+             "url": "/lit-and-loud.jpg"
+},
+
     ]
 }
 </pre>

@@ -63,3 +63,4 @@ Issues
   * Page.revision could be a hash of Page attributes and latest rev on each story
   * Page.trail = array of entries. entry = [Page.revision, source URL]
   * The trail should serialize a directed acyclic graph (allows for branches)
+  * if trails are branches and journal entries are commits, use git!

@@ -43,7 +43,7 @@ It would be good to document all keys, their purpose, and where (if) they are us
 
 
 
-Item Types
+Story Items
 -----------------
 
   * paragraph

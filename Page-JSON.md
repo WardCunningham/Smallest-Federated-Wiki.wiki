@@ -24,6 +24,8 @@ Example page JSON, from file data/pages/welcome-visitors
         }
     ],
     "trail": [
+                "http://fw.indiewebcamp",
+                "http://c2.com/~ward/fw"
     ],
     "journal": [
     ]
@@ -60,3 +62,4 @@ Issues
   * Story.revision could be a hash of the Story atrributes and latest rev on each item
   * Page.revision could be a hash of Page attributes and latest rev on each story
   * Page.trail = array of entries. entry = [Page.revision, source URL]
+  * The trail should serialize a directed acyclic graph (allows for branches)

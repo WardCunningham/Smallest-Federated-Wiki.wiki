@@ -35,7 +35,19 @@ It would be good to document all keys, their purpose, and where (if) they are us
 
 
 
-Identifier Issues
+Item Types
+-----------------
+
+  * paragraph
+  * image
+  * chart
+
+Trails
+-----------------
+
+
+
+Issues
 -----------------
 
   * Page has a name but its in the filename, not in the JSON (Perhaps the name is a munged version of the title?)

@@ -21,8 +21,11 @@ Example page JSON, from file data/pages/welcome-visitors
              "caption": "Ward's Lighted Electric Bike at [http://www.shift2bikes.org
                          /cal/viewpp2011.php#24-2144 Pedalpalooza]",
              "url": "/lit-and-loud.jpg"
-},
-
+        }
+    ],
+    "trail": [
+    ],
+    "journal": [
     ]
 }
 </pre>

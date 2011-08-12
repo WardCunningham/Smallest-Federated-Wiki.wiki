@@ -73,7 +73,7 @@ Pattern Forms
 * Heading templates
 * Refactoring goals and how-to
 
-### Data Publishing
+## Data Publishing
 
 Rich Datatypes
 

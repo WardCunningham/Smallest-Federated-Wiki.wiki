@@ -73,4 +73,24 @@ Pattern Forms
 * Heading templates
 * Refactoring goals and how-to
 
+### Data Publishing
+
+Rich Datatypes
+
+* Multiple parameter time series
+* Geographically based information
+* Factor/label calculation
+
+Visualizations
+
+* Dynamically load specific libraries
+* Loose association with datatypes
+* Rollup/Mashup support
+
+Data feeds
+
+* Import from server-side R scripts
+* Selective sync to public site
+* Stale data detection with guided refresh
+
 

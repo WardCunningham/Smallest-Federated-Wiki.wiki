@@ -17,3 +17,7 @@ One clicks the person-icon to view the page as it appeared on that person's site
 We have described the clone-on-edit policy. The clone-on-read alternative aggressively retrieves pages making the local wiki behaving like a cacheing proxy.
 
 Although servers are expected to keep history, reliable history cannot be assumed. Likewise, following a link may involve some searching to find the most suitable target page. When servers may, but do not have to make readers aware of clones not included in a page's journal.
+
+## Implementation
+
+One source for implementation inspiration is the Darcs Theory of Patches. http://en.wikibooks.org/wiki/Understanding_Darcs/Patch_theory

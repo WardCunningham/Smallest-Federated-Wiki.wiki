@@ -55,7 +55,8 @@ Trail
 
 Journal
 -----------------
-  * type=edit
+  * type:edit
+  * type:move
 
 
 Issues

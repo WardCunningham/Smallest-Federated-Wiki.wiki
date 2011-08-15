@@ -50,9 +50,12 @@ Story Items
   * image
   * chart
 
-Trails
+Trail
 -----------------
 
+Journal
+-----------------
+  * type=edit
 
 
 Issues

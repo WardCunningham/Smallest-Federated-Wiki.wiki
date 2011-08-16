@@ -20,4 +20,4 @@ Although servers are expected to keep history, reliable history cannot be assume
 
 ## Implementation
 
-One source for implementation inspiration is the Darcs Theory of Patches. http://en.wikibooks.org/wiki/Understanding_Darcs/Patch_theory (--donpdonp)
+In addition to FolkMemory, the Darcs Theory of Patches can provide inspiration to organising sets of patches. http://en.wikibooks.org/wiki/Understanding_Darcs/Patch_theory (--donpdonp)

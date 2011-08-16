@@ -1,6 +1,6 @@
 ## Implementation
 
-In addition to FolkMemory, the Darcs Theory of Patches can provide inspiration to organising sets of patches. http://en.wikibooks.org/wiki/Understanding_Darcs/Patch_theory (--donpdonp)
+In addition to FolkMemory, the Darcs Theory of Patches can provide inspiration to organising sets of patches. http://en.wikibooks.org/wiki/Understanding_Darcs/Patch_theory
 
 The federation of pages across wikis is an implementation of distributed version control.
 

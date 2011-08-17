@@ -31,8 +31,8 @@ Cross-page refactoring.
 
 * Render two pages in two lists that jQuery can sort. DONE.
 * Handle drag-and-drop between lists. DONE.
-* Implement server side ajax for updating two pages at once.
-* Resolve use of css IDs when viewing multiple identical paragraphs.
+* Implement server side ajax for updating two pages at once. DONE.
+* Resolve use of css IDs when viewing multiple identical paragraphs. TEST?
 
 ## Engaging Prototype
 

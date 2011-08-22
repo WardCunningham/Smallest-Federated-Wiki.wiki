@@ -62,12 +62,9 @@ Journal
 Issues
 -----------------
 
-  * Page.id = "[http|localstorage]://localhost/page-name"
-  * Page.revision = "contents hash"
-  * Story.id = Page.id+"/\<uuid>"
-  * Story.revision "contents hash"
-  * Items.id = Story.id+"/\<uuid>"
-  * Item.revision = "contents hash"
-  * Page.trail = array of entries. entry = [Page.revision, source URL]
+  * id = "[http|localstorage]://localhost/page-name"
+  * revision = "contents hash"
+  * story.items.id = Story.id+"/\<uuid>"
+  * story.items.revision = "contents hash"
+  * trail = array of entries. entry = [Page.revision, source URL]
   * The trail should serialize a directed acyclic graph (allows for branches)
-  * if trails are branches and journal entries are commits, use git!

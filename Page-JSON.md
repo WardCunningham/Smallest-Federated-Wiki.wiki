@@ -62,12 +62,12 @@ Journal
 Issues
 -----------------
 
-  * Page has a name but its in the filename, not in the JSON (Perhaps the name is a munged version of the title?)
-  * Story has no identifier
-  * Items use an id while pages have names. I suggest both have an id(uuid), revision and name.
-  * Item.revision could be a hash of the item content.
-  * Story.revision could be a hash of the Story atrributes and latest rev on each item
-  * Page.revision could be a hash of Page attributes and latest rev on each story
+  * Page.id = "[http|localstorage]://localhost/page-name"
+  * Page.revision = "contents hash"
+  * Story.id = Page.id+"/<uuid>"
+  * Story.revision "contents hash"
+  * Items.id = Story.id+"/<uuid>"
+  * Item.revision = "contents hash"
   * Page.trail = array of entries. entry = [Page.revision, source URL]
   * The trail should serialize a directed acyclic graph (allows for branches)
   * if trails are branches and journal entries are commits, use git!

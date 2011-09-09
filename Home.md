@@ -39,14 +39,14 @@ Cross-page refactoring.
 Mobile Friendly Gestures.
 
 * Hover/Tap to expose actions.
-* Internal link adds a column, discard to right.
+* Internal link adds a column, discard to right. DONE.
 * Side scrolling when active columns exceeds display width. 
 
 Paragraph Editor.
 
 * Tap or hover to bring up edit command.
 * Edit within pop-up dialog. DONE.
-* [+] to add new paragraph.
+* [+] to add new paragraph. DONE.
 
 Generalized Editor.
 

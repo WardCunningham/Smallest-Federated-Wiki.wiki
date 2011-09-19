@@ -23,8 +23,8 @@ We subdivide these into thrusts, and thrusts into bullets of activity.
 
 Federate multiple instances of this wiki.
 
-* Create sample pages that reference federated servers, probably by journaling clone events.
-* Render clone events as clickable links, clicking views current state of remote version.
+* Create sample pages that reference federated servers, probably by journaling fork events. DONE.
+* Render fork events as clickable links, clicking views current state of remote version. DONE.
 * Cache remote versions locally so that they too can be edited.
 
 Cross-page refactoring.

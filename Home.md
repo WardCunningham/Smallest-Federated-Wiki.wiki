@@ -60,7 +60,7 @@ Scripted Replication
 
 * How-to guild for getting instance, domain, site running.
 * Automated scripts in Puppet/CloudSmith
-* Plug-in machinery and repository
+* Plug-in machinery and repository. DONE.
 
 Selective Importer
 

@@ -83,7 +83,7 @@ Rich Datatypes
 
 Visualizations
 
-* Dynamically load specific libraries
+* Dynamically load specific libraries. DONE.
 * Loose association with datatypes
 * Rollup/Mashup support
 

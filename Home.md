@@ -54,24 +54,11 @@ Generalized Editor.
 * Image editor uploads images.
 * Data editor adds or removes datapoints.
 
-## PPR Relaunch
-
-Scripted Replication
+Simple Site Builder
 
 * How-to guild for getting instance, domain, site running.
-* Automated scripts in Puppet/CloudSmith
 * Plug-in machinery and repository. DONE.
-
-Selective Importer
-
-* Fat pointers to existing content
-* Interest driven pull to federated form
-* SisterSite new version after deletion
-
-Pattern Forms
-
-* Heading templates
-* Refactoring goals and how-to
+* Sync from local-storage to new site.
 
 ## Data Publishing
 

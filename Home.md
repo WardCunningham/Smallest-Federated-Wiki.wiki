@@ -4,7 +4,7 @@ The Smallest Federated Wiki project wants to be small in the "easy to learn powe
 
 # Project History
 
-* Create file hierarchy for client & server side code, persistant data, and system tests.
+* Create file hierarchy for client & server side code, persistent data, and system tests.
 * Create sample pages as flat json files. Make the first one really simple.
 * Implement a server that can render pages as html.
 * Implement client code for drag-and-drop refactoring.

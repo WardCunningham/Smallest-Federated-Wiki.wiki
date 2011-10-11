@@ -5,3 +5,5 @@ These are (or were) the Smallest Federated Wiki sites that explore one or more f
 * <http://www.personaltelco.net:1111> -- a battery powered installation that is only online for five minutes at the top of every hour. The Wikiduino server runs on an aging Arduino located in Nike's Community Garden. Maintained by <http://github.com/WardCunningham> and <http://github.com/RussellSenior>.
 
 * <http://sensors.c2.com> -- a flat-file clone of <http://github.com/WardCunningham/SensorServer> refreshed every five minutes with a perl script. This site demonstrates "data publishing" into the federation without running a full-service site. Apache serves this content from a CentOS box co-located in Goose Hollow. Maintained by <http://github.com/WardCunningham>.
+
+* <http://uwiki.me> -- SvenDowideit's static apache file server version - no server side script at all, and so properly read-only. Maintained by <http://github.com/SvenDowideit>

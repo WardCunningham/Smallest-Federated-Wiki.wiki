@@ -8,7 +8,7 @@ One difference with this setup is the Internet location of page clones will be t
 
 ## federated server discovery
 
-some client editable cfg that allows our mesh to know about other servers
+* some client editable cfg that allows our mesh to know about other servers
 
 ## federated page discovery
 

@@ -8,18 +8,68 @@ One difference with this setup is the Internet location of page clones will be t
 
 ## federated server discovery
 
-* some client editable cfg that allows our mesh to know about other servers
+Here we assume it is possible to test a dropped url to determine if it refers to a federated wiki site. Perhaps this can be done by inspecting the JSON. 
+
+* given a page with a factory
+* and browser open on another federated
+* when I drag the browser location to the factory
+* then the factory becomes a link (new item type) to that location
+* and the link includes the title and favicon
+
+And
+
+* given a link to a federated wiki
+* when I click the link
+* then the linked json is retrieved and rendered (as with other internal links)
+
+And
+
+* given a link to an ordinary website
+* when I click the link
+* then the browser goes to that website (as with other external links)
 
 ## federated page discovery
 
-* serendipty linking
-* browse per server
-* federated search (which also implies local search)
+Here we assume that a federated wiki server becomes aware of other servers through links or forks and that it will continually poll those servers for page names of interest.
 
-## colaboration workflow
+* given that I have visited another federated wiki site
+* and that site has a page with the same slug as a page of my own
+* when I view my own page
+* then I will be shown that another (sister) site have the same page
+* and the showing will be clickable as an internal link
 
-* requires that 'forking' is just a small part of the background mechanism.
-* more important, is the merge, push request, pull request, conversation UI work to ensure that we don't lose _wiki_, in the pursuit of _federated_
+And
+         
+* given that I have visited another federated wiki site
+* and that site has a page with the slug I reference in a page of my own
+* and I do not have a page with the slug I reference
+* when I click the link
+* then the linked json is retrieved and rendered (as with other internal links)
+
+## collaboration workflow
+
+Here we assume that the journal of a forked page is detailed enough to recognize where in the journal of the original the fork took place. (CouchDB numbers each entry in its SEQ to be sure this is possible.)
+
+* given an original page that I have forked
+* and the original page has changes
+* when I view the forked page
+* then I will be shown that the original (sister) page has changes
+
+And
+
+* given an original page that has been forked
+* and both the original page and the forked page have changes
+* when both pages are viewed at once
+* then conflicting actions will be highlighted in the journal
+
+And
+
+* given a page with a story item sourced from another federated wiki
+* and that item has been edited in the source version
+* when the copied story item is viewed
+* then the action that made the copy will be highlighted in the journal
+
+Practical use may indicate more use cases. In particular, periodically updated datasets should flow through the federation with actions (such as computations) reapplied where appropriate.
 
 ## editing a page I own
 

@@ -8,7 +8,7 @@ One difference with this setup is the Internet location of page clones will be t
 
 ## federated server discovery
 
-Here we assume it is possible to test a dropped url to determine if it refers to a federated wiki site. Perhaps this can be done by inspecting the JSON. 
+Here we assume it is possible to test a dropped url to determine if it refers to a federated wiki site. Perhaps this can be done by inspecting the JSON. I've submitted issue #52 asking for the creation of this mechanism.
 
 * given a page with a factory
 * and browser open on another federated

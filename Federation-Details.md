@@ -1,9 +1,9 @@
 ## Implementation
 
-In addition to FolkMemory, the [Darcs Theory of Patches](http://en.wikibooks.org/wiki/Understanding_Darcs/Patch_theory) can provide inspiration to organizing sets of patches. 
+In the following sections we'll develop the notion of a federated wiki by anticipating its behavior. We'll write in the [Given-When-Then](https://github.com/cucumber/cucumber/wiki/Given-When-Then) style made popular by the Cucumber testing framework.
 
+In addition to FolkMemory, the [Darcs Theory of Patches](http://en.wikibooks.org/wiki/Understanding_Darcs/Patch_theory) can provide inspiration to organizing sets of patches.
 The federation of pages across wikis is an implementation of [distributed version control] ( http://en.wikipedia.org/wiki/Distributed_revision_control).
-
 One difference with this setup is the Internet location of page clones will be tracked. In the popular DVCS systems, git, mercurial, etc, the location of the server is irrelevant. Only the commit author is recorded.
 
 ## federated server discovery

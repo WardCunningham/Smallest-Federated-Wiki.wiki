@@ -25,7 +25,7 @@ Federate multiple instances of this wiki.
 
 * Create sample pages that reference federated servers, probably by journaling fork events. DONE.
 * Render fork events as clickable links, clicking views current state of remote version. DONE.
-* Cache remote versions locally so that they too can be edited.
+* Fork remote versions locally so that they too can be edited. DONE.
 
 Cross-page refactoring.
 

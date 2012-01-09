@@ -79,13 +79,6 @@ Practical use may indicate more use cases. In particular, periodically updated d
 * and the page's journal should reflect the action
 
 
-## editing a page I own
-
-* given a place I own with a page I own
-* when I edit the page
-* then the page should update in place
-* and the page's journal should reflect the action
-
 ## editing a page I don't own
 
 * given a place I own

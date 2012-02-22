@@ -48,7 +48,7 @@ First, you must have installed Git. This may be downloaded at [git-scm.com](http
 
 ## Using NodeJS (Express)
 
-Though NodeJS is not the reference implementation of the Fed-Wiki server, it is the easiest method to get a production ready Fed-Wiki server farm. You will simply need to install NodeJS and pull the dependencies for the project. When using NodeJS, your Smallest Federated Wiki application is the actual web server, so Apache is not needed.
+Though NodeJS is not the reference implementation of the Federated Wiki server, it is the easiest method to get a production ready Federated Wiki server farm. You will simply need to install NodeJS and pull the dependencies for the project. When using NodeJS, your Smallest Federated Wiki application is the actual web server, so Apache is not needed.
 
 ### Using apt-get (Linux)
 
@@ -119,7 +119,7 @@ This is a fairly involved process, and I plan on providing a standalone .zip wit
 
     git clone https://github.com/WardCunningham/Smallest-Federated-Wiki.git
 
-5.  Now you will need to get the project's dependencies. Since npm requires root access to be installed, you will have to get your dependencies (node_modules) on a machine to you DO have root access to. So, you will have to install node on that other machine, clone the wiki there, and then run npm install within the directory Smallest-Federated-Wiki/server/express. You then will need to copy the node_modules directory to the Smallest-Federated-Wiki project on the other machine.
+5.  Now you will need to get the project's dependencies. Since npm requires root access to be installed, you will have to get your dependencies (node_modules) on a machine that you DO have root access to. So, you will have to install node on that other machine, clone the wiki there, and then run npm install within the directory Smallest-Federated-Wiki/server/express. You then will need to copy the node_modules directory to the Smallest-Federated-Wiki project on the other machine.
 
 6. It should work now. To run your server, type:
 

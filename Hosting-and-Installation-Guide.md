@@ -2,7 +2,7 @@
 
 ## Hosting
 
-If you are interested in hosting a Federated Wiki server farm, you will need to have a dedicated that computer is always connected to the internet. Your options are:
+If you are interested in hosting a Federated Wiki server farm, you will need to have a dedicated computer that is always connected to the internet. Your options are:
 
 1.  Have a desktop that is always connected to the internet.
 2.  Purchase access to a Virtual Cloud Server. 

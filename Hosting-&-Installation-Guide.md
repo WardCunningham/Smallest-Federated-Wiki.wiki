@@ -1,4 +1,4 @@
-#Installing The Smallest Federated Wiki Guide
+Hosting & Installation Guide
 
 ## Hosting
 

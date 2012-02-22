@@ -48,7 +48,7 @@ First, you must have installed Git. This may be downloaded at [git-scm.com](http
 
 ## Using NodeJS (Express)
 
-Though NodeJS is not the reference implementation of the Federated Wiki server, it is the easiest method to get a production ready Federated Wiki server farm. You will simply need to install NodeJS and pull the dependencies for the project. When using NodeJS, your Smallest Federated Wiki application is the actual web server, so Apache is not needed.
+Though NodeJS is not the reference implementation of the Federated Wiki server, it is the easiest method to get a production-ready Federated Wiki server farm. You will simply need to install NodeJS and pull the dependencies for the project. When using NodeJS, your Smallest Federated Wiki application is the actual web server, so Apache is not needed.
 
 ### Using apt-get (Linux)
 

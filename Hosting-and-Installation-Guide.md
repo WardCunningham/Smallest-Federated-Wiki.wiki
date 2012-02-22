@@ -1,4 +1,4 @@
-#Hosting & Installation Guide
+#Hosting and Installation Guide
 
 ## Hosting
 

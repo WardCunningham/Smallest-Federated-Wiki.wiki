@@ -13,7 +13,7 @@ If you are interested in hosting a Federated Wiki server farm, you will need to 
 
 This option gives you the most control. The disadvantage is that you probably are stuck with using an ISP like Comcast that restricts your upstream bandwidth to around 3-5MBPS. This is fine for a small scale web server, but it will not be enough for serious traffic. If you have a fiber optic connection, you should be fine with this option.
 
-If you connected through a router, you must go into the settings and open the port in which you intend on running your web server.
+If you are connected through a router, you must go into the settings and open the port in which you intend on running your web server.
 
 ### Virtual Private Cloud Server
 

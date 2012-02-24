@@ -56,7 +56,7 @@ Generalized Editor.
 
 Simple Site Builder
 
-* How-to guild for getting instance, domain, site running.
+* How-to guide for getting instance, domain, site running.
 * Plug-in machinery and repository. DONE.
 * Sync from local-storage to new site.
 

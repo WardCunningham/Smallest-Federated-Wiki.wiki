@@ -43,3 +43,5 @@ Can remap and filter any styles easily in XSLT.
 Cleaner mapping to hash/array standard representations of many current languages including javascript.
 
 Native to many javascript libraries including JQuery and other similar packages.
+
+The most compelling advantage is related to the above, that is is more appropriate for programming APIs because of this simple structure and mapping onto language objects.   Therefore, I think we might conclude that JSON is the native representation, but there will be significant interoperability advantages in supporting both in servers.  This means that SFW wouldn't use DOM objects much in the API specifications, but you might use it in clients, and some clients may even want to rely exclusively on XML "over the wire".

@@ -7,7 +7,7 @@ If you are interested in hosting a Federated Wiki server farm, you will need to 
 1.  Have a desktop that is always connected to the internet.
 2.  Purchase access to a Virtual Cloud Server. 
 3.  Have access to a web server through your ISP, university, or Hosting Service.
-4.  Use a PaaS (Platform as a Service).
+4.  Use a PaaS ([Platform as a Service](http://en.wikipedia.org/wiki/Platform_as_a_service)).
 
 ### Desktop
 

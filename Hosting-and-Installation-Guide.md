@@ -158,19 +158,19 @@ However there are couple of constraints :
 
 I found I only had a simple PHP server which I could set up as the access to a static site. But I didn't want to host the page files in the same place. Here's my simple solution :
 
-<?php
-  $url = "http://MY.DOMAIN.TLD/LONG/CONVOLUTED/PATH/TO/PAGES/DIRECTORY/";
-  $path = $_SERVER["REQUEST_URI"];
-  $word = substr($path,1);
-  $word = str_replace(".json","",$word);
+     <?php
+       $url = "http://MY.DOMAIN.TLD/LONG/CONVOLUTED/PATH/TO/PAGES/DIRECTORY/";
+       $path = $_SERVER["REQUEST_URI"];
+       $word = substr($path,1);
+       $word = str_replace(".json","",$word);
 
-  $word = strtolower($word);
-  if ($word != "") {
-    $url .= $word;
-  }
-  $p = file_get_contents($url);
-  echo $p;
-?>
+       $word = strtolower($word);
+       if ($word != "") {
+          $url .= $word;
+       }
+       $p = file_get_contents($url);
+       echo $p;
+    ?>
 
 Hints
 1.  You can store a favicon.png with the PHP script.  

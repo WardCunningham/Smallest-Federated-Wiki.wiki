@@ -145,3 +145,32 @@ WEBrick is the easier option for setting up a Federated Wiki server farm, but no
 Apache is the de-facto standard of web http servers. This is your most robust option for hosting a Sinatra based server farm. 
 
 [TODO]
+
+## Serving Static Files with PHP
+
+You should be able to host static json files on a server and have them pulled in via an SFW client from elsewhere.
+
+However there are couple of constraints : 
+
+1.  Your files must be available through a URL of the form http://my.domain.tld/pageslug.json without an extraneous path before the pageslug.
+
+2.  Note that although page files in your file-system have no ".json" extension, the SFW client will try to access them with one. You need to compensate for this.
+
+I found I only had a simple PHP server which I could set up as the access to a static site. But I didn't want to host the page files in the same place. Here's my simple solution :
+
+<?php
+  $url = "http://MY.DOMAIN.TLD/LONG/CONVOLUTED/PATH/TO/PAGES/DIRECTORY/";
+  $path = $_SERVER["REQUEST_URI"];
+  $word = substr($path,1);
+  $word = str_replace(".json","",$word);
+
+  $word = strtolower($word);
+  if ($word != "") {
+    $url .= $word;
+  }
+  $p = file_get_contents($url);
+  echo $p;
+?>
+
+Hints
+1.  You can store a favicon.png with the PHP script.  

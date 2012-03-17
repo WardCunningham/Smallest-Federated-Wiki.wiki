@@ -173,4 +173,5 @@ I found I only had a simple PHP server which I could set up as the access to a s
     ?>
 
 Hints
+
 1.  You can store a favicon.png with the PHP script.  

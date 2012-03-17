@@ -150,7 +150,7 @@ Apache is the de-facto standard of web http servers. This is your most robust op
 
 You should be able to host static json files on a server and have them pulled in via an SFW client from elsewhere.
 
-However there are couple of constraints : 
+However note a couple of constraints : 
 
 1.  Your files must be available through a URL of the form http://my.domain.tld/pageslug.json without an extraneous path before the pageslug.
 
@@ -174,4 +174,4 @@ I found I only had a simple PHP server which I could set up as the access to a s
 
 Hints
 
-1.  You can store a favicon.png with the PHP script.  
+1.  You can store a favicon.png in the same directory as the PHP script and the SFW client should find it.

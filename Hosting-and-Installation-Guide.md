@@ -194,26 +194,25 @@ Configure apache2
     <VirtualHost *:80>
       ServerName sfw.remixfreeip.org
       ServerAlias *.sfw.remixfreeip.org
-      ServerAlias 204.236.210.239
       DocumentRoot /home/ubuntu/sfw/client
       PassengerAppRoot /home/ubuntu/sfw/server/sinatra
       <Directory /home/ubuntu/sfw/client>
          AllowOverride all
          Options -MultiViews
       </Directory>
-    	ErrorLog /var/log/apache2/error.log
-    	LogLevel warn
-    	CustomLog /var/log/apache2/access.log combined
+      ErrorLog /var/log/apache2/error.log
+      LogLevel warn
+      CustomLog /var/log/apache2/access.log combined
     </VirtualHost>
     ^D
 
     a2ensite custom
-    a2enmod rewrite
+    a2enmod rewrite  # optional
     /etc/init.d/apache2 restart
     
     ^D   # give up root superpowers, human again : /
     
-Point your the DNS for your domain at this server, and you should have SFW instances available at (in the example config above): 
+Point the DNS for your domain at the server you have just configured. You should have SFW instances available at (in the example config above): 
 
 * sfw.remixfreeip.org
 * any-subdomin.sfw.remixfreeip.org

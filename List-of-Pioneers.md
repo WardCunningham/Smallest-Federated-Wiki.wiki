@@ -8,4 +8,4 @@ These are (or were) the Smallest Federated Wiki sites that explore one or more f
 
 * <http://uwiki.me> -- SvenDowideit's static apache file server version - no server side script at all, and so properly read-only. Maintained by <http://GitHub.com/SvenDowideit>
 
-* <http://sfw.remixfreeip.org> -- a Sinatra / Passenger / Apache install on an Amazon EC2 micro instance (tread lightly), running in "farm" mode.  Maintained by <http://github.com/onesunone>.
+* <http://sfw.remixfreeip.org> -- a Sinatra / Passenger / Apache install on an Amazon EC2 micro instance (tread lightly), running in "farm" mode.  Maintained by [Harlan Knight](http://github.com/onesunone).

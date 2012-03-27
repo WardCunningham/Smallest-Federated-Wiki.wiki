@@ -140,11 +140,84 @@ WEBrick is the easier option for setting up a Federated Wiki server farm, but no
 
 [TODO]
 
-## Using Apache (Sinatra)
+## Using Apache/Passenger (Sinatra)
 
-Apache is the de-facto standard of web http servers. This is your most robust option for hosting a Sinatra based server farm. 
+Apache is the de-facto standard of web http servers. Passenger is a popular Apache module for running Rack applications, including Sinatra. This is your most robust option for hosting a Sinatra based server farm. 
 
-[TODO]
+The instructions are for Ubuntu, tested on a brand new vanilla EC2 micro instance running 10.04 LTS.
+
+Packages
+
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get install -y curl git-core build-essential zlib1g-dev libssl-dev libreadline5-dev apache2 apache2-prefork-dev exim4 libapr1-dev libaprutil1-dev libcurl4-openssl-dev 
+
+RVM
+
+    bash -s stable < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer)
+    . ~/.bash_login
+    rvm install 1.9.2 --default   # go get a coffee.  heck, get dinner.
+
+Install SFW in a known location
+
+    cd /home/ubuntu     # if your home dir is something else, be sure to apply it throughout the steps below...
+    git clone https://github.com/WardCunningham/Smallest-Federated-Wiki.git sfw
+    cd sfw 
+    mkdir data/farm    
+    mv .htaccess .htaccess.disabled     # the current .htaccess caused no wiki content to render, and an error: "Error on /page/welcome-visitors/action:"
+    gem install bundler --no-rdoc --no-ri
+    bundle install --deployment --without=development:test
+    
+Passenger
+
+    gem install rack -v 1.3.5 --no-rdoc --no-ri         # you might want to check the SWF Gemfile
+    gem install sinatra -v 1.2.6 --no-rdoc --no-ri      # to make sure these are still the canonical versions...
+    gem install passenger --no-rdoc --no-ri
+
+    passenger-install-apache2-module      # follow the instructions, and pay attention to the output...
+
+    sudo su -   # become root
+
+    cat >> /etc/apache2/apache2.conf      # ...paste in the lines it tells you from the output above, something like these:
+    LoadModule passenger_module /home/ubuntu/.rvm/gems/ruby-1.9.2-p318/gems/passenger-3.0.11/ext/apache2/mod_passenger.so
+    PassengerRoot /home/ubuntu/.rvm/gems/ruby-1.9.2-p318/gems/passenger-3.0.11
+    PassengerRuby /home/ubuntu/.rvm/wrappers/ruby-1.9.2-p318/ruby
+    ^D
+
+Configure apache2
+   
+    # still as root...
+
+    cd /etc/apache2/sites-available
+
+    cat > custom                    # replace "sfw.remixfreeip.org" in the config below with your domain or subdomain
+    <VirtualHost *:80>
+      ServerName sfw.remixfreeip.org
+      ServerAlias *.sfw.remixfreeip.org
+      ServerAlias 204.236.210.239
+      DocumentRoot /home/ubuntu/sfw/client
+      PassengerAppRoot /home/ubuntu/sfw/server/sinatra
+      <Directory /home/ubuntu/sfw/client>
+         AllowOverride all
+         Options -MultiViews
+      </Directory>
+    	ErrorLog /var/log/apache2/error.log
+    	LogLevel warn
+    	CustomLog /var/log/apache2/access.log combined
+    </VirtualHost>
+    ^D
+
+    a2ensite custom
+    a2enmod rewrite
+    /etc/init.d/apache2 restart
+    
+    ^D   # give up root superpowers, human again : /
+    
+Point your the DNS for your domain at this server, and you should have SFW instances available at (in the example config above): 
+
+* sfw.remixfreeip.org
+* any-subdomin.sfw.remixfreeip.org
+* multi.level.subdomins.work.too.sfw.remixfreeip.org
 
 ## Serving Static Files with PHP
 

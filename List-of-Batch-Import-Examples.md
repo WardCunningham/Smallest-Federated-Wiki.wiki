@@ -19,3 +19,9 @@ Converted from UseMod wiki (in progress). Coded in Python.
 
 * http://thoughtstorms.info -- site
 * https://github.com/interstar/ThoughtStorms -- repo
+
+### Seminars
+Converted from html.
+
+* http://seminars.fed.wiki.org -- site
+* https://github.com/JoeBergin/Html-to-JSON-batch-converter -- repo

@@ -40,7 +40,7 @@ Mobile Friendly Gestures.
 
 * Hover/Tap to expose actions.
 * Internal link adds a column, discard to right. DONE.
-* Side scrolling when active columns exceeds display width. 
+* Side scrolling when active columns exceeds display width. DONE.
 
 Paragraph Editor.
 
@@ -56,7 +56,7 @@ Generalized Editor.
 
 Simple Site Builder
 
-* How-to guide for getting instance, domain, site running.
+* How-to guide for getting instance, domain, site running. DONE.
 * Plug-in machinery and repository. DONE.
 * Sync from local-storage to new site.
 

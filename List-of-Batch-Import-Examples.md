@@ -21,7 +21,8 @@ Converted from UseMod wiki (in progress). Coded in Python.
 * https://github.com/interstar/ThoughtStorms -- repo
 
 ### Seminars
-Converted from html.
+Converted from html. Coded in Ruby.
 
 * http://seminars.fed.wiki.org -- site
-* https://github.com/JoeBergin/Html-to-JSON-batch-converter -- repo
+* https://github.com/JoeBergin/Html-to-JSON-batch-converter -- General converter -- repo
+* https://github.com/JoeBergin/Batch-SFW-Scripts -- auxiliary helpers -- repo

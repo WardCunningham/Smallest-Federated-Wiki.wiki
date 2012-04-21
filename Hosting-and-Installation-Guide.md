@@ -247,3 +247,11 @@ I found I only had a simple PHP server which I could set up as the access to a s
 Hints
 
 1.  You can store a favicon.png in the same directory as the PHP script and the SFW client should find it.
+
+## Installation on Windows
+Some features like the drag and drop and local saving of wiki pages were tested on Windows 7 systems with node.js. The SFW git archive was copied on Dropbox to make it available on all user accounts (home and work). 
+
+    cd Smallest-Federated-Wiki/server/express
+    npm install
+    cd bin
+    node server.js

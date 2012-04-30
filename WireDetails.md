@@ -12,6 +12,7 @@ Web API:
 * GET / (root page, html)
 * GET /{name}.html (content page as html)
 * GET /{name}.json (content page as json)
+* GET /recent-changes.json (get a list of recently changed pages)
 * GET /view/SOMETHING??
 * PUT /page/{name}/add
 * PUT /page/{name}/move

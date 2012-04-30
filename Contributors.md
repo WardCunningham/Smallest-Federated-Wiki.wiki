@@ -19,3 +19,4 @@ A number of people have helped this project in a variety of ways. Each has taken
 * Eric Wilkison
 * Peter Cunningham
 * Paul Stoffregen
+* Sven Dowideit

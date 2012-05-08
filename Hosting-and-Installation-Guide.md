@@ -1,3 +1,4 @@
+
 #Hosting and Installation Guide
 
 ## Hosting
@@ -36,6 +37,7 @@ Like this Virtual Cloud Server option, you will have to subscribe to a hosting s
 
 Service Providers:
 
+* [Heroku](http://heroku.com) (basic level is free)
 * [Joyent](http://no.de)
 
 ## Requirements
@@ -132,7 +134,63 @@ This is a fairly involved process, and I plan on providing a standalone .zip wit
 
 8.  To terminate, type control-c.
 
+
+## Using Heroku
+
+If you're new to heroku, check out http://www.heroku.com/ and https://devcenter.heroku.com/articles/quickstart -- or in short:
+
+    gem install heroku
+    heroku login
+
+cd to your SFW app root dir, then:
+
+    heroku create sfw123 --stack cedar   # sfw123 is the app name, choose anything you like 
+
+Heroku will tell you something like:
+
+    Creating sfw123... done, stack is cedar
+    http://sfw123.herokuapp.com/ | git@heroku.com:sfw123.git
+    Git remote heroku added
+
+Great, now you can:
+
+    git push heroku master
+
+Heroku will install your gems, deploy your app, and remind you of its URL:
     
+    http://sfw123.herokuapp.com deployed to Heroku
+    
+Go visit this URL, you should have a SFW app running there.  
+
+But wait, there's more.  
+Heroku has an [ephemeral filesystem](https://devcenter.heroku.com/articles/dyno-isolation#ephemeral_filesystem) -- 
+meaning that on every deploy, your files will get reset to only what's in the git repo.  
+Not so good for a wiki that stores pages in the file system.
+
+So we need to store our data in Couch.  
+Go get the free CouchDB addon: https://addons.heroku.com/cloudant, and add it thus:
+
+    heroku config:set STORE_TYPE=CouchStore
+    heroku config:set COUCHDB_URL=xxx  # Your couchdb URL from Cloudant
+
+Restart your app for good measure:
+    
+    heroku restart
+    
+If you want to run in farm mode, set these too:
+  
+    heroku config:set FARM_MODE=true
+    heroku config:set FARM_DOMAINS=fedwiki.mydomain.org
+    
+In this example, all subdomains *.fedwiki.mydomain.org will be served by your app.
+Of course you'll also have to [point the DNS at Heroku](https://devcenter.heroku.com/articles/custom-domains#dns_setup) -- remember you are on the Cedar stack when you look at these docs.
+
+That's about it.  One tip: when you're trying to push a branch, use
+
+    git push heroku HEAD:master --force    
+    
+This will clobber whatever is on Heroku's master branch (which is what gets deployed) with the HEAD of your current branch.
+
 
 ## Using WEBrick (Sinatra)
 

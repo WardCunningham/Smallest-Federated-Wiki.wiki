@@ -1,4 +1,3 @@
-
 #Hosting and Installation Guide
 
 ## Hosting
@@ -136,6 +135,8 @@ This is a fairly involved process, and I plan on providing a standalone .zip wit
 
 
 ## Using Heroku
+
+Heroku is a platform as a service.  You "git push" your code, and they run it.  You can scale up more instances if you get heavy traffic, but the first instance is free.  You have ruby console access, and can see logs, but have no shell access.  This may seem strange at first, but with all this comes a lot of simplicity and scalability.
 
 If you're new to heroku, check out http://www.heroku.com/ and https://devcenter.heroku.com/articles/quickstart -- or in short:
 

@@ -2,3 +2,6 @@
 * Travis Wellman: just found this OSGI-ish thing from ibm for javascript: https://jazz.net/about/about-jazz-platform.jsp 
 * nick theoutpost: demo of new design / css: http://kitchen.theoutpost.io:3010/
 * nick theoutpost: http://kitchen.theoutpost.io:3010/view/welcome-visitors/view/smallest-federated-wiki-development
+* Harlan: Open Your Project 
+  * source: https://github.com/harlantwood/open_your_project
+  * demo: http://www.openyourproject.org/

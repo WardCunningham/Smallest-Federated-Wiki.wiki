@@ -8,3 +8,4 @@ These are (or were) the Smallest Federated Wiki sites that explore one or more f
 
 * <http://uwiki.me> -- SvenDowideit's static apache file server version - no server side script at all, and so properly read-only. Maintained by <http://GitHub.com/SvenDowideit>
 
+* <http://theoutpost.io> -- This site utilizes multiple NodeJS Federated Wikis as well as experimentation with real-time chat via socket.io Maintained by <http://GitHub.com/hallahan>

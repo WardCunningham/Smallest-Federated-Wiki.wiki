@@ -203,7 +203,7 @@ WEBrick is the easier option for setting up a Federated Wiki server farm, but no
 
 Apache is the de-facto standard of web http servers. Passenger is a popular Apache module for running Rack applications, including Sinatra. This is your most robust option for hosting a Sinatra based server farm. 
 
-(See Issue #228 regarding session stores in ec2.)
+(See Issue [#228](https://github.com/WardCunningham/Smallest-Federated-Wiki/pull/228) regarding session stores in ec2.)
 
 The instructions are for Ubuntu, tested on a brand new vanilla EC2 micro instance running 10.04 LTS.
 

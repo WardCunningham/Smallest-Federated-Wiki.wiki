@@ -104,7 +104,7 @@ To terminate, type control-c.
 
 You will have to take this option if you do not have root access to your server or you are not using a PaaS. The functionality will be the same with this option, but you will not be able to run the server on port 80 without root access.
 
-This is a fairly involved process, and I plan on providing a standalone .zip with everything you need so that you do not need to take thse steps.
+This is a fairly involved process, and I plan on providing a standalone .zip with everything you need so that you do not need to take these steps.
 
 1.  cd into the directory in which you would like to install NodeJS.
 2.  Clone the Github repository and install locally:

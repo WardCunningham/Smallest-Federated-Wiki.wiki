@@ -10,4 +10,4 @@
 * nick theoutpost: http://kitchen.theoutpost.io:3010/view/welcome-visitors/view/smallest-federated-wiki-development
 * harlan: Open Your Project 
   * source: https://github.com/harlantwood/open_your_project
-  * demo: http://www.openyourproject.org/
+  * demo: http://alpha.openyourproject.org/

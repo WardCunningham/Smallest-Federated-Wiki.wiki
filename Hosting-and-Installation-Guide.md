@@ -134,7 +134,7 @@ This is a fairly involved process, and I plan on providing a standalone .zip wit
 8.  To terminate, type control-c.
 
 
-## Using Heroku
+## Using Heroku (Sinatra)
 
 Heroku is a platform as a service.  You "git push" your code, and they run it.  You can scale up more instances if you get heavy traffic, but the first instance is free.  You have ruby console access, and can see logs, but have no shell access.  This may seem strange at first, but with all this comes a lot of simplicity and scalability.
 
@@ -157,7 +157,7 @@ Great, now you can:
 
     git push heroku master
 
-Heroku will install your gems, deploy your app, and remind you of its URL:
+Heroku will identify the Sinatra app (from the presence of `config.ru`), install your gems, deploy your app, and remind you of its URL:
     
     http://sfw123.herokuapp.com deployed to Heroku
     
@@ -166,13 +166,18 @@ Go visit this URL, you should have a SFW app running there.
 But wait, there's more.  
 Heroku has an [ephemeral filesystem](https://devcenter.heroku.com/articles/dyno-isolation#ephemeral_filesystem) -- 
 meaning that on every deploy, your files will get reset to only what's in the git repo.  
-Not so good for a wiki that stores pages in the file system.
+Not so good for a wiki that stores pages in the file system. 
 
-So we need to store our data in Couch.  
-Go get the free CouchDB addon: https://addons.heroku.com/cloudant, and add it thus:
+Fortunately, the Sinatra implementation of the Federated Wiki has an optional `CouchStore` for permanent storage instead of the file-system. The NodeJS implementation has not yet been updated in this way, see [issue #241](https://github.com/WardCunningham/Smallest-Federated-Wiki/issues/241) to follow progress.
+
+To store our data in Couch we can use one of the free CouchDB addons available to Heroku users, such as [Cloudant](https://addons.heroku.com/cloudant). This can be added from the command-line:
+
+    heroku addons:add cloudant:oxygen
+
+Then run `heroku config` to list the settings for your app and you should see a `CLOUDANT_URL`. Federated Wiki looks for a 'COUCHDB_URL' so we'll need to copy this value into a new setting, as well as set the store type, as follows:
 
     heroku config:set STORE_TYPE=CouchStore
-    heroku config:set COUCHDB_URL=xxx  # Your couchdb URL from Cloudant
+    heroku config:set COUCHDB_URL=xxx  # Your CLOUDANT_URL from Cloudant
 
 Restart your app for good measure:
     

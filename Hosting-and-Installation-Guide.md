@@ -157,7 +157,7 @@ Great, now you can:
 
     git push heroku master
 
-Heroku will identify the Sinatra app (from the presence of `config.ru`), install your gems, deploy your app, and remind you of its URL:
+Heroku will identify the Sinatra app (from the presence of `Gemfile`), install your gems, deploy your app (running what it finds in `Procfile`), and remind you of its URL:
     
     http://sfw123.herokuapp.com deployed to Heroku
     

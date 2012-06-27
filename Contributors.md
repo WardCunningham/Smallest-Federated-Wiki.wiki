@@ -4,7 +4,7 @@ A number of people have helped this project in a variety of ways. Each has taken
 * Amber Case
 * Edward Borasky
 * Don Park
-* Mark Dilly
+* Mark Dilley
 * Mitch Sonies
 * Stephen Judkins
 * Mike Hawash

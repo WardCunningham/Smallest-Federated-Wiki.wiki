@@ -145,7 +145,7 @@ If you're new to heroku, check out http://www.heroku.com/ and https://devcenter.
 
 cd to your SFW app root dir, then:
 
-    heroku create sfw123 --stack cedar   # sfw123 is the app name, choose anything you like 
+    heroku create sfw123   # sfw123 is the app name, choose anything you like 
 
 Heroku will tell you something like:
 

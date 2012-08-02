@@ -6,7 +6,7 @@ I've been trying to federate wiki for a decade. [FolkMemory](http://c2.com/cgi/w
 
 ## Trails
 
-Ants form trails by following pheromones left by others. Similarly visitors will leave enough history that trails will from between federated wikis. We now consider recording and rendering this history.
+Ants form trails by following pheromones left by others. Similarly visitors will leave enough history that trails will form between federated wikis. We now consider recording and rendering this history.
 
 Every page has an edit history called the journal. Editing changes hands through copying a remote page onto the editor's own wiki. We say, the editor has cloned the remote page, making it his/her own. Further edits occur in place. The original author is welcome to clone the revisions back or continue authoring on their original fork. This is the scenario shown in the following mockup: the history shows his edits to her clone of his orignal work.
 

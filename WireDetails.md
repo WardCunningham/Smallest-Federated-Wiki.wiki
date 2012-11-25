@@ -18,7 +18,6 @@ Web API:
 * PUT /page/{name}/move
 * PUT /page/{name}/remove
 * PUT /page/{name}/edit
-* GET /favicon.png
 * GET /remote/{name}.json
 
 <pre>

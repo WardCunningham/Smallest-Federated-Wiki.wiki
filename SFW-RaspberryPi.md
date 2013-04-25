@@ -36,7 +36,7 @@ create a folder for node
 
     mkdir ~/nodejs && cd $_
 
-get a known working version of node _there is a known problem with at least one 0.10.x version_
+get a known working version of node _currently (Apr 2013) the limiting factor is substack/bouncy_
 
     wget -N http://nodejs.org/dist/v0.8.23/node-v0.8.23.tar.gz
 

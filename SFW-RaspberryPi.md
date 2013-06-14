@@ -42,7 +42,7 @@ get a known working version of node _currently (Apr 2013) the limiting factor is
 
 unpack
 
-    tar xzvf node-latest.tar.gz && cd `ls -rd node-v*`
+    tar xzvf node-v0.8.23.tar.gz && cd node-v0.8.23
 
 configure
 
@@ -105,7 +105,6 @@ example:
     192.168.1.68:3000
 
 In the terminal you can stop SFW again by typing Ctrl-C
-
 
 
 

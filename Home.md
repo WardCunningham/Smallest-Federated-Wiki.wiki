@@ -50,7 +50,7 @@ Paragraph Editor.
 
 Generalized Editor.
 
-* Similar gestures open plug-in editors.
+* Similar gestures open plug-in editors. DONE.
 * Image editor uploads images.
 * Data editor adds or removes datapoints.
 
@@ -58,26 +58,26 @@ Simple Site Builder
 
 * How-to guide for getting instance, domain, site running. DONE.
 * Plug-in machinery and repository. DONE.
-* Sync from local-storage to new site.
+* Sync from local-storage to new site. DONE.
 
 ## Data Publishing
 
 Rich Datatypes
 
-* Multiple parameter time series
-* Geographically based information
+* Multiple parameter time series. DONE.
+* Geographically based information. DONE.
 * Factor/label calculation
 
 Visualizations
 
 * Dynamically load specific libraries. DONE.
-* Loose association with datatypes
-* Rollup/Mashup support
+* Loose association with datatypes. DONE.
+* Rollup/Mashup support. DONE.
 
 Data feeds
 
 * Import from server-side R scripts
-* Selective sync to public site
+* Selective sync to public site. DONE.
 * Stale data detection with guided refresh
 
 

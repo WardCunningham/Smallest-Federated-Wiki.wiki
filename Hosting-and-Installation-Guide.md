@@ -4,7 +4,7 @@ Notice: These instructions are for hosting the ruby version of the federated wik
 
     npm install -g wiki
 
-See [npm](https://www.npmjs.com/package/wiki) for further details.
+See [npm](https://www.npmjs.com/package/wiki) for project details or [Deploying a wiki](http://forage.ward.fed.wiki.org/deploying-a-wiki.html) for a quick hosted solution.
 
 ## Hosting
 

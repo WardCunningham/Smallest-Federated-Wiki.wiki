@@ -1,5 +1,11 @@
 #Hosting and Installation Guide
 
+Notice: These instructions are for hosting the ruby version of the federated wiki server. Current development is taking place in node.js hosted in a different repository and distributed through the node package manager, npm. To install it type:
+
+    npm install -g wiki
+
+See [npm](https://www.npmjs.com/package/wiki) for further details.
+
 ## Hosting
 
 If you are interested in hosting a Federated Wiki server farm, you will need to have a dedicated computer that is always connected to the internet. Your options are:

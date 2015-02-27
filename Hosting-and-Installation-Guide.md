@@ -149,23 +149,26 @@ If you're new to heroku, check out http://www.heroku.com/ and https://devcenter.
     gem install heroku
     heroku login
 
-cd to your SFW app root dir, then:
+Create a directory for a local copy of the GitHub repository, cd to it and clone the repository from GitHub:
+
+    git clone https://github.com/WardCunningham/Smallest-Federated-Wiki.git
+
+Then create the Heroku application:
 
     heroku create sfw123   # sfw123 is the app name, choose anything you like 
 
 Heroku will tell you something like:
 
     Creating sfw123... done, stack is cedar
-    http://sfw123.herokuapp.com/ | git@heroku.com:sfw123.git
-    Git remote heroku added
-
+    https://sfw123.herokuapp.com/ | https://git.heroku.com/sfw123.git
+   
 Great, now you can:
 
     git push heroku master
 
 Heroku will identify the Sinatra app (from the presence of `Gemfile`), install your gems, deploy your app (running what it finds in `Procfile`), and remind you of its URL:
     
-    http://sfw123.herokuapp.com deployed to Heroku
+    https://sfwjjg.herokuapp.com deployed to Heroku
     
 Go visit this URL, you should have a SFW app running there.  
 
@@ -176,18 +179,28 @@ Not so good for a wiki that stores pages in the file system.
 
 Fortunately, the Sinatra implementation of the Federated Wiki has an optional `CouchStore` for permanent storage instead of the file-system. The NodeJS implementation has not yet been updated in this way, see [issue #241](https://github.com/WardCunningham/Smallest-Federated-Wiki/issues/241) to follow progress.
 
-To store our data in Couch we can use one of the free CouchDB addons available to Heroku users, such as [Cloudant](https://addons.heroku.com/cloudant). This can be added from the command-line:
+To store our data in Couch we can use a free CouchDB service. Heroku have discontinued their Cloudant add-on, so you'll need to use another provider such as [Cloudant](https://cloudant.com/) itself. Sign up on their web site, log in to your dashboard and create a database called sfw. N.B. This name is hard-coded into the SFW program so you can't use another name without modifying the code.
 
-    heroku addons:add cloudant:oxygen
+When you've created the database, click on it in the Dashboard and then click on the "API URL" link. You'll see something like this, which is where your database can be accessed:
 
-Then run `heroku config` to list the settings for your app and you should see a `CLOUDANT_URL`. Federated Wiki looks for a 'COUCHDB_URL' so we'll need to copy this value into a new setting, as well as set the store type, as follows:
+    https://ebenezerscrooge.cloudant.com/sfw/_all_docs
+
+To tell your SFW instance to use the Cloudant service, set the following environment variables:
 
     heroku config:set STORE_TYPE=CouchStore
-    heroku config:set COUCHDB_URL=xxx  # Your CLOUDANT_URL from Cloudant
+    heroku config:set COUCHDB_URL=xxx
+
+The URL you need as xxx is:
+
+    https://ebenezerscrooge:mypassword@ebenezerscrooge.cloudant.com/
+
+The user name and password need to be passed in the URL to authenticate the access. N.B. do not put the sfw database name in the URL because, as noted above, the program appends it.
 
 Restart your app for good measure:
     
     heroku restart
+
+Go to your Heroku URL and you should see the wiki running with the Cloudant data store.
     
 If you want to run in farm mode, set these too:
   

@@ -192,15 +192,15 @@ To tell your SFW instance to use the Cloudant service, set the following environ
 
 The URL you need as xxx is:
 
-    https://ebenezerscrooge:mypassword@ebenezerscrooge.cloudant.com/
+    https://ebenezerscrooge:mypassword@ebenezerscrooge.cloudant.com
 
-The user name and password need to be passed in the URL to authenticate the access. N.B. do not put the sfw database name in the URL because, as noted above, the program appends it.
+The user name and password need to be passed in the URL to authenticate the access. N.B. do not put the trailing / or the sfw database name in the URL because, as noted above, the program appends them.
 
 Restart your app for good measure:
     
     heroku restart
 
-Go to your Heroku URL and you should see the wiki running with the Cloudant data store.
+Go to your Heroku URL again and you should see the wiki running with the Cloudant data store.
     
 If you want to run in farm mode, set these too:
   

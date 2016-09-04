@@ -32,7 +32,7 @@ Cross-page refactoring.
 * Render two pages in two lists that jQuery can sort. DONE.
 * Handle drag-and-drop between lists. DONE.
 * Implement server side ajax for updating two pages at once. DONE.
-* Resolve use of css IDs when viewing multiple identical paragraphs. TEST?
+* Resolve use of css IDs when viewing multiple identical paragraphs. DONE.
 
 ## Engaging Prototype
 
@@ -51,7 +51,7 @@ Paragraph Editor.
 Generalized Editor.
 
 * Similar gestures open plug-in editors. DONE.
-* Image editor uploads images.
+* Image editor uploads images. DONE.
 * Data editor adds or removes datapoints.
 
 Simple Site Builder
@@ -66,7 +66,7 @@ Rich Datatypes
 
 * Multiple parameter time series. DONE.
 * Geographically based information. DONE.
-* Factor/label calculation
+* Factor/label calculation. DONE.
 
 Visualizations
 
@@ -76,7 +76,7 @@ Visualizations
 
 Data feeds
 
-* Import from server-side R scripts
+* Import from server-side scripts. DONE.
 * Selective sync to public site. DONE.
 * Stale data detection with guided refresh
 
